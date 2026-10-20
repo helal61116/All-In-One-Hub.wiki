@@ -88,5 +88,5 @@ We may update this Privacy Policy periodically. Any modifications will be posted
 If you have questions, feedback, or concerns regarding this Privacy Policy or your data, please contact:
 
 - **Developer / Support:** Cow Farm Manager Support Team  
-- **Email:** support@cowfarmmanager.com *(or your developer email)*  
+- **Email:** helal61116@gmail.com *(or your developer email)*  
 - **App Package Name:** `com.cowfarm.app.cow_farm_manager`
